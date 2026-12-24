@@ -20,8 +20,8 @@ bevy = { version = "0.20", default-features = false, features = [
     "keyboard",
     "gamepad",
 ] }
-bevy_mod_openxr = { git = "https://github.com/awtterpip/bevy_oxr.git", rev = "ce6799dbca9d80f2a658d39ad6ac4dc58c2fdc0d" }
-bevy_mod_xr = { git = "https://github.com/awtterpip/bevy_oxr.git", rev = "ce6799dbca9d80f2a658d39ad6ac4dc58c2fdc0d" }
+bevy_mod_openxr = { git = "https://github.com/awtterpip/bevy_oxr.git", rev = "e33b525269a7bdb7016c7607d99839f94bac8ba7" }
+bevy_mod_xr = { git = "https://github.com/awtterpip/bevy_oxr.git", rev = "e33b525269a7bdb7016c7607d99839f94bac8ba7" }
 openxr = "0.22"
 
 [lints.clippy]
